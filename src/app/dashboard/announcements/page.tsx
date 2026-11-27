@@ -61,6 +61,26 @@ interface Announcement {
   _count: { responses: number };
 }
 
+// Zamienia adresy (https://… oraz ścieżki /dokumenty/…) w treści ogłoszenia na klikalne linki.
+const LINK_RE = /(https?:\/\/[^\s]+|\/dokumenty\/[^\s]+)/g;
+function linkify(text: string) {
+  return text.split(LINK_RE).map((part, i) =>
+    i % 2 === 1 ? (
+      <a
+        key={i}
+        href={part}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-blue-600 underline underline-offset-2 hover:text-blue-800"
+      >
+        {part.startsWith("/dokumenty/") ? "📄 Pobierz dokument (PDF)" : part}
+      </a>
+    ) : (
+      part
+    )
+  );
+}
+
 const TYPE_MAP: Record<string, { label: string; color: string }> = {
   INFO: { label: "Info", color: "bg-blue-100 text-blue-700" },
   TRAINING: { label: "Trening", color: "bg-green-100 text-green-700" },
@@ -214,7 +234,7 @@ export default function AnnouncementsPage() {
                   </div>
                 </CardHeader>
                 <CardContent className="space-y-3">
-                  <p className="text-sm whitespace-pre-wrap">{a.content}</p>
+                  <p className="text-sm whitespace-pre-wrap break-words">{linkify(a.content)}</p>
 
                   <div className="flex items-center justify-between text-xs text-muted-foreground">
                     <span>{a.author.name} &middot; {new Date(a.createdAt).toLocaleDateString("pl-PL", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</span>
