@@ -15,6 +15,7 @@ interface ConsentSection {
   title: string;
   content: string;
   checkLabel: string;
+  link?: { href: string; label: string };
 }
 
 const CONSENTS: ConsentSection[] = [
@@ -75,8 +76,8 @@ Oświadczam, że jestem świadomy/a ryzyka związanego z uprawianiem sportu kont
   },
   {
     id: "consentGoodPractice",
-    title: "Akceptacja Dobrych Praktyk i Regulaminu",
-    content: `Oświadczam, że zapoznałem/am się z dokumentem "Dobre Praktyki - Praca z dziećmi w Stowarzyszeniu Wybieram Hokej" i akceptuję zawarte w nim zasady, w tym:
+    title: "Standardy ochrony małoletnich, Dobre Praktyki i Regulamin",
+    content: `Oświadczam, że zapoznałem/am się ze "Standardami ochrony małoletnich w Stowarzyszeniu Wybieram Hokej" (wersja 2.0, przyjęta uchwałą Zarządu z dnia 14.12.2026 r.) oraz z dokumentem "Dobre Praktyki - Praca z dziećmi w Stowarzyszeniu Wybieram Hokej", akceptuję zawarte w nich zasady i zapoznam z nimi moje dziecko w sposób dostosowany do jego wieku. Najważniejsze zasady:
 
 BEZPIECZEŃSTWO I OCHRONA DZIECI:
 - Zero tolerancji dla przemocy fizycznej, psychicznej i werbalnej
@@ -95,8 +96,9 @@ KOMUNIKACJA:
 - Otwartość na pytania i sugestie rodziców
 
 ZGŁASZANIE NIEPRAWIDŁOWOŚCI:
-Każdy przypadek podejrzenia przemocy, dyskryminacji lub naruszenia praw dziecka powinien być niezwłocznie zgłoszony do Zarządu Stowarzyszenia.`,
-    checkLabel: "Zapoznałem/am się z Dobrymi Praktykami i akceptuję regulamin",
+Każdy przypadek podejrzenia przemocy, dyskryminacji lub naruszenia praw dziecka powinien być niezwłocznie zgłoszony do Koordynatora ds. Standardów ochrony małoletnich (Wojciech Komorowski, tel. 534 710 717) lub do Zarządu Stowarzyszenia.`,
+    link: { href: "/dokumenty/standardy-ochrony-maloletnich-swh.pdf", label: "Pobierz Standardy ochrony małoletnich (PDF)" },
+    checkLabel: "Zapoznałem/am się ze Standardami ochrony małoletnich i Dobrymi Praktykami i akceptuję regulamin",
   },
   {
     id: "consentData",
@@ -239,6 +241,16 @@ export default function ConsentsPage() {
                     <pre className="whitespace-pre-wrap text-sm text-gray-700 font-sans leading-relaxed">
                       {consent.content}
                     </pre>
+                    {consent.link && (
+                      <a
+                        href={consent.link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 inline-block text-sm font-medium text-blue-600 underline"
+                      >
+                        📄 {consent.link.label}
+                      </a>
+                    )}
                   </div>
                   <label className="flex items-start gap-3 cursor-pointer">
                     <input

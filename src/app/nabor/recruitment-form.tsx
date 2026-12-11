@@ -411,11 +411,20 @@ export function RecruitmentForm() {
                       required
                     />
                     <span className="text-sm">
-                      <strong>Akceptacja regulaminu i zasad dobrych praktyk *</strong>
+                      <strong>Standardy ochrony małoletnich, regulamin i dobre praktyki *</strong>
                       <br />
-                      Zapoznałem/am się z regulaminem Stowarzyszenia Wybieram Hokej
-                      oraz zasadami dobrych praktyk obowiązującymi w klubie (zasady
-                      fair play, szacunek dla trenerów i kolegów, punktualność,
+                      Zapoznałem/am się ze{" "}
+                      <a
+                        href="/dokumenty/standardy-ochrony-maloletnich-swh.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-600 underline"
+                      >
+                        Standardami ochrony małoletnich
+                      </a>{" "}
+                      obowiązującymi w Stowarzyszeniu Wybieram Hokej, z regulaminem
+                      Stowarzyszenia oraz zasadami dobrych praktyk obowiązującymi w klubie
+                      (zasady fair play, szacunek dla trenerów i kolegów, punktualność,
                       odpowiedzialność za sprzęt) i zobowiązuję się do ich przestrzegania.
                     </span>
                   </label>
