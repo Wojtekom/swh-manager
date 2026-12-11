@@ -77,7 +77,7 @@ Oświadczam, że jestem świadomy/a ryzyka związanego z uprawianiem sportu kont
   {
     id: "consentGoodPractice",
     title: "Standardy ochrony małoletnich, Dobre Praktyki i Regulamin",
-    content: `Oświadczam, że zapoznałem/am się ze "Standardami ochrony małoletnich w Stowarzyszeniu Wybieram Hokej" (wersja 2.0, przyjęta uchwałą Zarządu z dnia 14.12.2026 r.) oraz z dokumentem "Dobre Praktyki - Praca z dziećmi w Stowarzyszeniu Wybieram Hokej", akceptuję zawarte w nich zasady i zapoznam z nimi moje dziecko w sposób dostosowany do jego wieku. Najważniejsze zasady:
+    content: `Oświadczam, że zapoznałem/am się ze "Standardami ochrony małoletnich w Stowarzyszeniu Wybieram Hokej" (wersja 2.0, przyjęta uchwałą Zarządu z dnia 10.12.2026 r.) oraz z dokumentem "Dobre Praktyki - Praca z dziećmi w Stowarzyszeniu Wybieram Hokej", akceptuję zawarte w nich zasady i zapoznam z nimi moje dziecko w sposób dostosowany do jego wieku. Najważniejsze zasady:
 
 BEZPIECZEŃSTWO I OCHRONA DZIECI:
 - Zero tolerancji dla przemocy fizycznej, psychicznej i werbalnej
